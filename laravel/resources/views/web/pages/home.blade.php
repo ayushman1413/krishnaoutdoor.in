@@ -32,6 +32,7 @@
             <div class="hero-grid"></div>
             <div class="hero-noise"></div>
             <div class="container hero-inner reveal">
+                <h1 class="seo-h1">{{ $seo->h1Override() ?: 'Outdoor Advertising Agency in Ahmedabad | Krishna Outdoor' }}</h1>
             </div>
         </section>
         <!--<section aria-label="Krishna Outdoor network highlights" class="stats stats-strip">-->

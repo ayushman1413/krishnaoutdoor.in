@@ -121,7 +121,7 @@ class CampaignController extends Controller
         try {
             if ($r = $this->deny(Permission::VIEW_CAMPAIGN->value)) return $r;
             return view('admin.pages.campaign.campaign-list', [
-                'campaigns' => Campaign::orderBy('created_at', 'desc')->get()
+                'campaigns' => Campaign::with('seo')->orderBy('created_at', 'desc')->get()
             ]);
         } catch (Exception $e) {
             return $this->fail($e);

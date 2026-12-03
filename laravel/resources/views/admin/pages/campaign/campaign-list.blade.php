@@ -74,6 +74,12 @@
                                                     <li><a href="{{ route('admin.view.campaign.update', ['id' => $campaign->id]) }}"
                                                             class="dropdown-link-primary"><i data-feather="edit" class="mr-1"></i> Edit Campaign</a></li>
                                                 @endcan
+                                                @can(\App\Enums\Permission::EDIT_SEO->value)
+                                                    @if ($campaign->seo)
+                                                        <li><a href="{{ route('admin.view.seo.update', ['id' => $campaign->seo->id]) }}"
+                                                                class="dropdown-link-primary"><i data-feather="search" class="mr-1"></i> SEO Settings</a></li>
+                                                    @endif
+                                                @endcan
                                                 @can(\App\Enums\Permission::DELETE_CAMPAIGN->value)
                                                     <li><a href="javascript:handleDelete('{{ $campaign->id }}');"
                                                             class="dropdown-link-danger"><i data-feather="trash-2" class="mr-1"></i> Delete Campaign</a></li>
