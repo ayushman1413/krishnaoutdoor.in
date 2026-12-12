@@ -39,6 +39,7 @@
 <input aria-label="Ask Krishna AI" autocomplete="off" id="chatInput" placeholder="Type a message…" type="text"/>
 <button aria-label="Send message" type="submit">Send</button>
 </form>
+<p class="chat-consent" style="margin:4px 12px 0;font-size:10px;color:#999;line-height:1.3;">By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer" style="color:#d32634;text-decoration:underline;">Privacy Policy</a>.</p>
 <div class="chat-direct"><span>Need a person?</span><a href="tel:{{ $chatOffice['phone'] }}" aria-label="Call us on {{ $chatOffice['phone_display'] }}">Call us</a><a href="mailto:info@krishnaoutdoor.in">Email</a></div>
 </div>
 </div>

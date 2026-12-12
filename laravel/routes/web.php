@@ -194,6 +194,18 @@ Route::get('/social-media-marketing-mumbai', function () {
 
 /*
 |--------------------------------------------------------------------------
+| Privacy Policy
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/privacy-policy', function () {
+    $seo = \App\Services\SeoResolver::forRoute('view.privacy.policy');
+    return view('web.pages.privacy-policy', compact('seo'));
+})->name('view.privacy.policy');
+
+
+/*
+|--------------------------------------------------------------------------
 | Old / SEO Redirect Routes
 |--------------------------------------------------------------------------
 */

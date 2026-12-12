@@ -93,6 +93,7 @@
                 <button type="submit" class="btn red fsl-submit">Get Free Site List <b>→</b></button>
                 <a class="btn fsl-whatsapp" id="fslWhatsapp" href="{{ $whatsapp }}" target="_blank" rel="noopener">Or chat on WhatsApp <b>→</b></a>
             </div>
+            <p style="margin:8px 0 0;font-size:11px;color:#888;line-height:1.4;text-align:center;">By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer" style="color:#d32634;text-decoration:underline;">Privacy Policy</a>.</p>
         </form>
     </div>
 </div></section>

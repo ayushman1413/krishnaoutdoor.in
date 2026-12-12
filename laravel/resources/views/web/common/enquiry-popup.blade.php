@@ -181,6 +181,8 @@
                 <span>→</span>
             </button>
 
+            <p class="enquiry-popup-consent">By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p>
+
         </form>
 
     </div>
@@ -522,6 +524,23 @@
 
     transform: translateY(-1px);
 
+}
+
+
+/* Consent */
+
+.enquiry-popup-consent {
+    margin: 6px 0 0;
+    color: #999;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 10px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.enquiry-popup-consent a {
+    color: #d32634;
+    text-decoration: underline;
 }
 
 

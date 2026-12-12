@@ -387,7 +387,7 @@
                     class="kr-note"
                     id="enquiryStatus"
                 >
-                    We’ll use your information to respond to this enquiry.
+                    By submitting, you agree to our <a href="{{ route(‘view.privacy.policy’) }}" target="_blank" rel="noopener noreferrer" style="color: #d32634; text-decoration: underline;">Privacy Policy</a>.
                 </div>
 
             </form>

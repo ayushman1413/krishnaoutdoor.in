@@ -1459,7 +1459,7 @@ body.kr-image-lightbox-open{overflow:hidden!important;}
         @if(session('message'))
             {{ session('message')['description'] }}
         @else
-            We'll use your details only to review your application.
+            By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer" style="color: #d32634; text-decoration: underline;">Privacy Policy</a>.
         @endif
     </div>
 </form></div></div></section>

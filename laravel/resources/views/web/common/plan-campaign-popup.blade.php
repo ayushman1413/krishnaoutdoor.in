@@ -80,6 +80,8 @@
 
                 <button type="submit" class="btn-ascent-md w-full flex items-center justify-center uppercase tracking-wide">GET MY MEDIA PLAN</button>
 
+                <p style="margin:8px 0 0;font-size:11px;color:#888;line-height:1.4;text-align:center;">By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer" style="color:#d32634;text-decoration:underline;">Privacy Policy</a>.</p>
+
             </form>
 
         </div>
