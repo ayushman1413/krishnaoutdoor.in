@@ -388,7 +388,7 @@
                     class="kr-note"
                     id="enquiryStatus"
                 >
-                    By submitting, you agree to our <a href="{{ route(‘view.privacy.policy’) }}" target="_blank" rel="noopener noreferrer" style="color: #d32634; text-decoration: underline;">Privacy Policy</a>.
+                    By submitting, you agree to our <a href="{{ route('view.privacy.policy') }}" target="_blank" rel="noopener noreferrer" style="color: #d32634; text-decoration: underline;">Privacy Policy</a>.
                 </div>
 
             </form>
