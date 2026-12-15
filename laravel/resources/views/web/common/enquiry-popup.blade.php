@@ -58,6 +58,7 @@
         >
 
             <input type="hidden" name="_token" value="" data-lazy-csrf>
+            @include('web.common.honeypot')
 
             <!-- Name -->
             <div class="enquiry-field">

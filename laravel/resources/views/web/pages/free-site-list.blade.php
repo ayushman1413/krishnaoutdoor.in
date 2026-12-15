@@ -49,6 +49,7 @@
 
         <form class="fsl-form" method="POST" action="{{ route('handle.free.site.list') }}" novalidate>
             <input type="hidden" name="_token" value="" data-lazy-csrf>
+            @include('web.common.honeypot')
             <h2 class="fsl-form-title">Get Free Site List</h2>
 
             <div class="fsl-field">

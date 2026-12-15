@@ -46,8 +46,10 @@ if(chatbot && chatPanel){
    chatMessages.appendChild(wrap);scrollBottom();
  };
  const botSay=(data)=>{addMessage(fmt(data.reply||data.text)+linkList(data.links),'bot',true);showChips(data.chips)};
+ let lastSent=0;
  const send=(text)=>{
    const value=(text||'').trim();if(!value)return;
+   const now=Date.now();if(now-lastSent<1500)return;lastSent=now;
    clearChips();addMessage(esc(value),'user');
    const thinking=showThinking();const started=Date.now();
    api('/chat/message',{message:value}).then(data=>{

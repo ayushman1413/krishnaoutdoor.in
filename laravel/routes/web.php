@@ -31,11 +31,11 @@ use Illuminate\Support\Facades\Artisan;
 Route::get('/csrf-token', function () {
     return response()->json(['token' => csrf_token()])
         ->header('Cache-Control', 'no-store, private');
-})->name('csrf.token');
+})->middleware('throttle:30,1')->name('csrf.token');
 
 // Krishna AI chatbot (see app/Services/Chat).
 Route::get('/chat/history', [ChatController::class, 'history'])->middleware('throttle:60,1')->name('chat.history');
-Route::post('/chat/message', [ChatController::class, 'message'])->middleware('throttle:40,1')->name('chat.message');
+Route::post('/chat/message', [ChatController::class, 'message'])->middleware('throttle:chat')->name('chat.message');
 Route::post('/chat/forget', [ChatController::class, 'forget'])->middleware('throttle:10,1')->name('chat.forget');
 
 // Maintenance helpers: signed-in admins only (they used to be open to anyone).
@@ -267,7 +267,7 @@ Route::get('/free-site-list', [FormController::class, 'viewFreeSiteList'])
     ->name('view.free.site.list');
 
 Route::post('/free-site-list', [FormController::class, 'handleFreeSiteListSubmit'])
-    ->middleware('throttle:10,1')
+    ->middleware(['throttle:enquiry', 'honeypot'])
     ->name('handle.free.site.list');
 
 Route::get('/thank-you', function () {
@@ -289,14 +289,17 @@ Route::get('/thank-you', function () {
 */
 
 Route::post('/contact-enquiry', [FormController::class, 'handleContactFormSubmit'])
+    ->middleware(['throttle:enquiry', 'honeypot'])
     ->name('handle.contact.enquiry');
 
 
 Route::post('/career-enquiry', [FormController::class, 'handleCareerFormSubmit'])
+    ->middleware(['throttle:enquiry', 'honeypot'])
     ->name('handle.career.enquiry');
 
 
 Route::post('/plan-campaign-enquiry', [FormController::class, 'handlePlanCampaignFormSubmit'])
+    ->middleware(['throttle:enquiry', 'honeypot'])
     ->name('handle.plan.campaign.enquiry');
 
 
@@ -307,6 +310,7 @@ Route::post('/plan-campaign-enquiry', [FormController::class, 'handlePlanCampaig
 */
 
 Route::post('/popup-enquiry', [FormController::class, 'handlePopupEnquirySubmit'])
+    ->middleware(['throttle:enquiry', 'honeypot'])
     ->name('handle.popup.enquiry');
 
 
