@@ -205,6 +205,16 @@ return [
         'service' => ['name' => 'Social Media Marketing in Mumbai', 'type' => 'Social Media Marketing', 'area' => ['Mumbai']],
     ],
 
+    'view.privacy.policy' => [
+        'path' => '/privacy-policy',
+        'label' => 'Privacy Policy',
+        'parent' => 'view.home',
+        'region' => null,
+        'index' => false,
+        'title' => 'Privacy Policy | Krishna Outdoor',
+        'description' => 'Read the Krishna Outdoor privacy policy: how we collect, use and protect your information when you use our website and outdoor advertising services.',
+    ],
+
     // Conversion landing page: kept out of search results and the sitemap.
     'view.free.site.list' => [
         'path' => '/free-site-list',
