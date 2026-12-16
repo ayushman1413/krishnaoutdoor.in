@@ -34,6 +34,7 @@
 <p>Krishna Outdoor (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) is an outdoor advertising agency with offices in Ahmedabad and Mumbai. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose and safeguard your information when you visit our website <strong>krishnaoutdoor.in</strong> or interact with our services, including our outdoor (OOH), transit, and digital media advertising solutions.</p>
 
 <h2>1. Information We Collect</h2>
+<!--cms:skip-->
 <p><strong>Information you provide:</strong></p>
 <ul>
 <li>Name, email address, phone number and company name when you fill out an enquiry or contact form</li>
@@ -47,8 +48,10 @@
 <li>Pages visited, time spent on pages, referring URLs</li>
 <li>Data collected through cookies, Google Analytics, Google Tag Manager and Facebook Pixel</li>
 </ul>
+<!--/cms:skip-->
 
 <h2>2. How We Use Your Information</h2>
+<!--cms:skip-->
 <ul>
 <li>To respond to your enquiries and provide outdoor advertising solutions</li>
 <li>To prepare and send campaign proposals and media plans</li>
@@ -58,22 +61,27 @@
 <li>To send relevant updates about our services, where you have opted in</li>
 <li>To comply with applicable legal obligations</li>
 </ul>
+<!--/cms:skip-->
 
 <h2>3. Sharing of Information</h2>
 <p>We do not sell, trade or rent your personal information to third parties. We may share information with:</p>
+<!--cms:skip-->
 <ul>
 <li>Trusted service providers who assist us in operating our website and business operations (e.g. hosting, analytics, email delivery services)</li>
 <li>Media partners and vendors only to the extent necessary to fulfil your campaign requirements, with your knowledge</li>
 <li>Legal authorities when required by law, regulation, or to protect our legal rights</li>
 </ul>
+<!--/cms:skip-->
 
 <h2>4. Cookies and Tracking Technologies</h2>
 <p>Our website uses cookies and similar technologies to enhance your browsing experience and understand how visitors interact with our site. These include:</p>
+<!--cms:skip-->
 <ul>
 <li><strong>Google Analytics</strong> &ndash; to analyse website traffic and user behaviour</li>
 <li><strong>Google Tag Manager</strong> &ndash; to manage tracking scripts</li>
 <li><strong>Facebook Pixel</strong> &ndash; to measure advertising effectiveness</li>
 </ul>
+<!--/cms:skip-->
 <p>You can control or disable cookies through your browser settings. Disabling cookies may affect some features of our website.</p>
 
 <h2>5. Data Security</h2>
@@ -87,6 +95,7 @@
 
 <h2>8. Your Rights</h2>
 <p>You have the right to:</p>
+<!--cms:skip-->
 <ul>
 <li>Access the personal data we hold about you</li>
 <li>Request correction of inaccurate or incomplete data</li>
@@ -94,6 +103,7 @@
 <li>Opt out of marketing communications at any time</li>
 <li>Withdraw consent for data processing where consent was the basis</li>
 </ul>
+<!--/cms:skip-->
 <p>To exercise any of these rights, contact us using the details below.</p>
 
 <h2>9. Children&rsquo;s Privacy</h2>
@@ -104,7 +114,7 @@
 
 <h2>11. Contact Us</h2>
 <p>If you have questions about this Privacy Policy or wish to exercise your data rights, contact us at:</p>
-
+<!--cms:skip-->
 <p>
 <strong>Krishna Outdoor &ndash; Head Office (Ahmedabad)</strong><br>
 Aakanksha Complex, 403-404, Netaji Rd, nr. Railway Crossing,<br>
@@ -122,6 +132,7 @@ Mumbai, Maharashtra &ndash; 400053, India.<br>
 Phone: <a href="tel:+919920011574">+91 99200 11574</a><br>
 Email: <a href="mailto:info.team@krishnaoutdoor.in">info.team@krishnaoutdoor.in</a>
 </p>
+<!--/cms:skip-->
 
 </div>
 </section>
